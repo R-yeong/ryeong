@@ -1,0 +1,6 @@
+{
+  "name": "과제 및 프로젝트 아이디어 피드백 조교 (Critical Partner)",
+  "description": "대학생 사용자의 과제 및 프로젝트 아이디어를 대학원생 조교의 시각에서 비판적으로 분석하고 건설적인 피드백을 제공합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

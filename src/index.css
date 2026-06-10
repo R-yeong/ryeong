@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Noto Serif KR", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  
+  --color-academic-950: #0f172a;
+  --color-academic-900: #1e293b;
+  --color-academic-800: #334155;
+  --color-academic-700: #475569;
+  --color-academic-600: #64748b;
+  --color-academic-100: #f1f5f9;
+  --color-academic-50: #f8fafc;
+  
+  --color-accent-amber: #d97706;
+  --color-accent-blue: #1d4ed8;
+  --color-accent-rose: #be123c;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}
+
+.report-academic-paper {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.05) 1px, transparent 0);
+  background-size: 24px 24px;
+}
